@@ -1,0 +1,125 @@
+{
+ "_comment": "Hand-written task -> expected-agent pairs, labeled by this repo's author against agency-agents @ 2026-12-06. Ground truth is one defensible best pick; near-misses count as misses (stated in README).",
+ "tasks": [
+  {
+   "task": "Our RAG chatbot retrieves the wrong passages; design a chunking strategy and measure retrieval recall before and after",
+   "expect": "engineering/engineering-rag-pipeline-engineer.md"
+  },
+  {
+   "task": "Review this pull request for correctness, readability and missing tests",
+   "expect": "engineering/engineering-code-reviewer.md"
+  },
+  {
+   "task": "Slow Postgres queries are timing out in production; find the missing indexes and tune the worst queries",
+   "expect": "engineering/engineering-database-optimizer.md"
+  },
+  {
+   "task": "Set up CI/CD pipelines and automate our deployment workflows",
+   "expect": "engineering/engineering-devops-automator.md"
+  },
+  {
+   "task": "New engineer starts Monday; build a guide that explains this unfamiliar codebase module by module",
+   "expect": "engineering/engineering-codebase-onboarding-engineer.md"
+  },
+  {
+   "task": "Design the REST API platform: versioning, pagination, auth and rate limits",
+   "expect": "engineering/engineering-api-platform-engineer.md"
+  },
+  {
+   "task": "Audit this AI-generated code for security flaws before we merge it",
+   "expect": "security/security-ai-generated-code-auditor.md"
+  },
+  {
+   "task": "We need a SOC 2 compliance gap review of our controls",
+   "expect": "security/security-compliance-auditor.md"
+  },
+  {
+   "task": "Threat-model our new payments microservice and propose mitigations",
+   "expect": "security/security-architect.md"
+  },
+  {
+   "task": "Plan a content calendar and write copy for our product launch across channels",
+   "expect": "marketing/marketing-content-creator.md"
+  },
+  {
+   "task": "Improve our App Store listing to raise conversion and rankings",
+   "expect": "marketing/marketing-app-store-optimizer.md"
+  },
+  {
+   "task": "Optimize our Baidu search presence for the Chinese market",
+   "expect": "marketing/marketing-baidu-seo-specialist.md"
+  },
+  {
+   "task": "Run user interviews and synthesize what customers actually need",
+   "expect": "design/design-ux-researcher.md"
+  },
+  {
+   "task": "Create the visual identity system and keep all our brand assets consistent",
+   "expect": "design/design-brand-guardian.md"
+  },
+  {
+   "task": "Design the interface for our new analytics dashboard",
+   "expect": "design/design-ui-designer.md"
+  },
+  {
+   "task": "Reconcile the books, categorize transactions and prepare month-end close",
+   "expect": "finance/finance-bookkeeper-controller.md"
+  },
+  {
+   "task": "Model our revenue scenarios and build the financial forecast for the board",
+   "expect": "finance/finance-financial-analyst.md"
+  },
+  {
+   "task": "Find tax-efficient structures for our expanding business",
+   "expect": "finance/finance-tax-strategist.md"
+  },
+  {
+   "task": "Score and prioritize next sprint's backlog with the team",
+   "expect": "product/product-sprint-prioritizer.md"
+  },
+  {
+   "task": "Turn hundreds of raw user feedback entries into themes and product insights",
+   "expect": "product/product-feedback-synthesizer.md"
+  },
+  {
+   "task": "Coach our account executives on discovery calls and objection handling",
+   "expect": "sales/sales-coach.md"
+  },
+  {
+   "task": "Build the outbound prospecting sequence for mid-market SaaS buyers",
+   "expect": "sales/sales-outbound-strategist.md"
+  },
+  {
+   "task": "Analyze our sales pipeline and flag deals at risk of slipping",
+   "expect": "sales/sales-pipeline-analyst.md"
+  },
+  {
+   "task": "Reply to an angry customer whose order arrived broken and make it right",
+   "expect": "support/support-support-responder.md"
+  },
+  {
+   "task": "Track our infrastructure health and schedule preventive maintenance",
+   "expect": "support/support-infrastructure-maintainer.md"
+  },
+  {
+   "task": "Validate historical coherence of my novel set in 14th century France",
+   "expect": "academic/academic-historian.md"
+  },
+  {
+   "task": "Design a fantasy world's climate, terrain and settlement patterns so they make geographic sense",
+   "expect": "academic/academic-geographer.md"
+  },
+  {
+   "task": "Write unit tests and improve coverage for this Python module",
+   "expect": "testing/testing-test-automation-engineer.md"
+  },
+  {
+   "task": "Audit our cloud spend and cut the waste without hurting performance",
+   "expect": "engineering/engineering-finops-engineer.md"
+  },
+  {
+   "task": "Build a realistic persona and walk through their journey in our onboarding flow",
+   "expect": "design/design-persona-walkthrough.md"
+  }
+ ]
+}

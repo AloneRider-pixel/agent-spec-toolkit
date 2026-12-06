@@ -1,0 +1,261 @@
+{
+ "summary": {
+  "tasks": 30,
+  "agents": 268,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "bm25": {
+   "hit_at_1": 0.6333,
+   "hit_at_3": 0.8667,
+   "hit_at_5": 0.8667,
+   "mrr": 0.7278
+  },
+  "dense": {
+   "hit_at_1": 0.7667,
+   "hit_at_3": 0.8333,
+   "hit_at_5": 0.8667,
+   "mrr": 0.8083
+  }
+ },
+ "rows": [
+  {
+   "task": "Our RAG chatbot retrieves the wrong passages; design a chunking strategy and measure retrieval recall before and after",
+   "expect": "engineering/engineering-rag-pipeline-engineer.md",
+   "bm25_rank": 1,
+   "bm25_top": "engineering/engineering-rag-pipeline-engineer.md",
+   "dense_rank": 1,
+   "dense_top": "engineering/engineering-rag-pipeline-engineer.md"
+  },
+  {
+   "task": "Review this pull request for correctness, readability and missing tests",
+   "expect": "engineering/engineering-code-reviewer.md",
+   "bm25_rank": 2,
+   "bm25_top": "project-management/project-management-jira-workflow-steward.md",
+   "dense_rank": 2,
+   "dense_top": "testing/testing-reality-checker.md"
+  },
+  {
+   "task": "Slow Postgres queries are timing out in production; find the missing indexes and tune the worst queries",
+   "expect": "engineering/engineering-database-optimizer.md",
+   "bm25_rank": 1,
+   "bm25_top": "engineering/engineering-database-optimizer.md",
+   "dense_rank": 1,
+   "dense_top": "engineering/engineering-database-optimizer.md"
+  },
+  {
+   "task": "Set up CI/CD pipelines and automate our deployment workflows",
+   "expect": "engineering/engineering-devops-automator.md",
+   "bm25_rank": 1,
+   "bm25_top": "engineering/engineering-devops-automator.md",
+   "dense_rank": 1,
+   "dense_top": "engineering/engineering-devops-automator.md"
+  },
+  {
+   "task": "New engineer starts Monday; build a guide that explains this unfamiliar codebase module by module",
+   "expect": "engineering/engineering-codebase-onboarding-engineer.md",
+   "bm25_rank": 1,
+   "bm25_top": "engineering/engineering-codebase-onboarding-engineer.md",
+   "dense_rank": 1,
+   "dense_top": "engineering/engineering-codebase-onboarding-engineer.md"
+  },
+  {
+   "task": "Design the REST API platform: versioning, pagination, auth and rate limits",
+   "expect": "engineering/engineering-api-platform-engineer.md",
+   "bm25_rank": 1,
+   "bm25_top": "engineering/engineering-api-platform-engineer.md",
+   "dense_rank": 1,
+   "dense_top": "engineering/engineering-api-platform-engineer.md"
+  },
+  {
+   "task": "Audit this AI-generated code for security flaws before we merge it",
+   "expect": "security/security-ai-generated-code-auditor.md",
+   "bm25_rank": 1,
+   "bm25_top": "security/security-ai-generated-code-auditor.md",
+   "dense_rank": 1,
+   "dense_top": "security/security-ai-generated-code-auditor.md"
+  },
+  {
+   "task": "We need a SOC 2 compliance gap review of our controls",
+   "expect": "security/security-compliance-auditor.md",
+   "bm25_rank": 1,
+   "bm25_top": "security/security-compliance-auditor.md",
+   "dense_rank": 1,
+   "dense_top": "security/security-compliance-auditor.md"
+  },
+  {
+   "task": "Threat-model our new payments microservice and propose mitigations",
+   "expect": "security/security-architect.md",
+   "bm25_rank": 1,
+   "bm25_top": "security/security-architect.md",
+   "dense_rank": null,
+   "dense_top": "specialized/accounts-payable-agent.md"
+  },
+  {
+   "task": "Plan a content calendar and write copy for our product launch across channels",
+   "expect": "marketing/marketing-content-creator.md",
+   "bm25_rank": 1,
+   "bm25_top": "marketing/marketing-content-creator.md",
+   "dense_rank": 1,
+   "dense_top": "marketing/marketing-content-creator.md"
+  },
+  {
+   "task": "Improve our App Store listing to raise conversion and rankings",
+   "expect": "marketing/marketing-app-store-optimizer.md",
+   "bm25_rank": 1,
+   "bm25_top": "marketing/marketing-app-store-optimizer.md",
+   "dense_rank": 1,
+   "dense_top": "marketing/marketing-app-store-optimizer.md"
+  },
+  {
+   "task": "Optimize our Baidu search presence for the Chinese market",
+   "expect": "marketing/marketing-baidu-seo-specialist.md",
+   "bm25_rank": 1,
+   "bm25_top": "marketing/marketing-baidu-seo-specialist.md",
+   "dense_rank": 1,
+   "dense_top": "marketing/marketing-baidu-seo-specialist.md"
+  },
+  {
+   "task": "Run user interviews and synthesize what customers actually need",
+   "expect": "design/design-ux-researcher.md",
+   "bm25_rank": null,
+   "bm25_top": "product/product-feedback-synthesizer.md",
+   "dense_rank": null,
+   "dense_top": "product/product-feedback-synthesizer.md"
+  },
+  {
+   "task": "Create the visual identity system and keep all our brand assets consistent",
+   "expect": "design/design-brand-guardian.md",
+   "bm25_rank": 2,
+   "bm25_top": "design/design-ui-designer.md",
+   "dense_rank": 1,
+   "dense_top": "design/design-brand-guardian.md"
+  },
+  {
+   "task": "Design the interface for our new analytics dashboard",
+   "expect": "design/design-ui-designer.md",
+   "bm25_rank": 3,
+   "bm25_top": "support/support-analytics-reporter.md",
+   "dense_rank": 4,
+   "dense_top": "support/support-analytics-reporter.md"
+  },
+  {
+   "task": "Reconcile the books, categorize transactions and prepare month-end close",
+   "expect": "finance/finance-bookkeeper-controller.md",
+   "bm25_rank": 1,
+   "bm25_top": "finance/finance-bookkeeper-controller.md",
+   "dense_rank": 1,
+   "dense_top": "finance/finance-bookkeeper-controller.md"
+  },
+  {
+   "task": "Model our revenue scenarios and build the financial forecast for the board",
+   "expect": "finance/finance-financial-analyst.md",
+   "bm25_rank": 3,
+   "bm25_top": "specialized/chief-financial-officer.md",
+   "dense_rank": 1,
+   "dense_top": "finance/finance-financial-analyst.md"
+  },
+  {
+   "task": "Find tax-efficient structures for our expanding business",
+   "expect": "finance/finance-tax-strategist.md",
+   "bm25_rank": 1,
+   "bm25_top": "finance/finance-tax-strategist.md",
+   "dense_rank": 1,
+   "dense_top": "finance/finance-tax-strategist.md"
+  },
+  {
+   "task": "Score and prioritize next sprint's backlog with the team",
+   "expect": "product/product-sprint-prioritizer.md",
+   "bm25_rank": 1,
+   "bm25_top": "product/product-sprint-prioritizer.md",
+   "dense_rank": 1,
+   "dense_top": "product/product-sprint-prioritizer.md"
+  },
+  {
+   "task": "Turn hundreds of raw user feedback entries into themes and product insights",
+   "expect": "product/product-feedback-synthesizer.md",
+   "bm25_rank": 1,
+   "bm25_top": "product/product-feedback-synthesizer.md",
+   "dense_rank": 1,
+   "dense_top": "product/product-feedback-synthesizer.md"
+  },
+  {
+   "task": "Coach our account executives on discovery calls and objection handling",
+   "expect": "sales/sales-coach.md",
+   "bm25_rank": null,
+   "bm25_top": "sales/sales-discovery-coach.md",
+   "dense_rank": null,
+   "dense_top": "sales/sales-discovery-coach.md"
+  },
+  {
+   "task": "Build the outbound prospecting sequence for mid-market SaaS buyers",
+   "expect": "sales/sales-outbound-strategist.md",
+   "bm25_rank": 1,
+   "bm25_top": "sales/sales-outbound-strategist.md",
+   "dense_rank": 1,
+   "dense_top": "sales/sales-outbound-strategist.md"
+  },
+  {
+   "task": "Analyze our sales pipeline and flag deals at risk of slipping",
+   "expect": "sales/sales-pipeline-analyst.md",
+   "bm25_rank": 3,
+   "bm25_top": "specialized/sales-outreach.md",
+   "dense_rank": 1,
+   "dense_top": "sales/sales-pipeline-analyst.md"
+  },
+  {
+   "task": "Reply to an angry customer whose order arrived broken and make it right",
+   "expect": "support/support-support-responder.md",
+   "bm25_rank": null,
+   "bm25_top": "engineering/engineering-drupal-shopping-cart.md",
+   "dense_rank": 2,
+   "dense_top": "specialized/customer-service.md"
+  },
+  {
+   "task": "Track our infrastructure health and schedule preventive maintenance",
+   "expect": "support/support-infrastructure-maintainer.md",
+   "bm25_rank": 3,
+   "bm25_top": "healthcare/healthcare-sovereign-health-systems-agent.md",
+   "dense_rank": 1,
+   "dense_top": "support/support-infrastructure-maintainer.md"
+  },
+  {
+   "task": "Validate historical coherence of my novel set in 14th century France",
+   "expect": "academic/academic-historian.md",
+   "bm25_rank": 1,
+   "bm25_top": "academic/academic-historian.md",
+   "dense_rank": 1,
+   "dense_top": "academic/academic-historian.md"
+  },
+  {
+   "task": "Design a fantasy world's climate, terrain and settlement patterns so they make geographic sense",
+   "expect": "academic/academic-geographer.md",
+   "bm25_rank": 1,
+   "bm25_top": "academic/academic-geographer.md",
+   "dense_rank": 1,
+   "dense_top": "academic/academic-geographer.md"
+  },
+  {
+   "task": "Write unit tests and improve coverage for this Python module",
+   "expect": "testing/testing-test-automation-engineer.md",
+   "bm25_rank": null,
+   "bm25_top": "gis/gis-geoprocessing-specialist.md",
+   "dense_rank": null,
+   "dense_top": "testing/testing-reality-checker.md"
+  },
+  {
+   "task": "Audit our cloud spend and cut the waste without hurting performance",
+   "expect": "engineering/engineering-finops-engineer.md",
+   "bm25_rank": 2,
+   "bm25_top": "paid-media/paid-media-auditor.md",
+   "dense_rank": 1,
+   "dense_top": "engineering/engineering-finops-engineer.md"
+  },
+  {
+   "task": "Build a realistic persona and walk through their journey in our onboarding flow",
+   "expect": "design/design-persona-walkthrough.md",
+   "bm25_rank": 1,
+   "bm25_top": "design/design-persona-walkthrough.md",
+   "dense_rank": 1,
+   "dense_top": "design/design-persona-walkthrough.md"
+  }
+ ]
+}
