@@ -135,3 +135,31 @@ def test_invalid_yaml_without_recoverable_fields_reports_parse(tmp_path):
     p = tmp_path / "a.md"
     p.write_text("---\n- just\n- a list\n---\nbody\n", encoding="utf-8")
     assert "invalid YAML frontmatter" in (parse_spec(p).parse_error or "")
+
+
+# --- PLACEHOLDER must mean a marker, not the word appearing in prose ---
+import pytest
+
+
+@pytest.mark.parametrize(
+    "line,flagged",
+    [
+        ("TODO: write this later.", True),
+        ("- TBD", True),
+        ("| TBD | Guest endorsement |", True),
+        ("lorem ipsum dolor sit amet", True),
+        ("<!-- TODO add examples -->", True),
+        ("No debug output, no TODO in production code paths", False),
+        ("Mark values `[PLACEHOLDER]` until playtested", False),
+        ("TMS quirks: placeholder mangling and ICU gaps", False),
+    ],
+)
+def test_placeholder_rule_matches_markers_not_prose(tmp_path, line, flagged):
+    p = tmp_path / "a.md"
+    p.write_text(
+        "---\nname: X\ndescription: a description long enough to pass the word check\n---\n"
+        f"# Rules\n{line}\n" + "word " * 320,
+        encoding="utf-8",
+    )
+    codes = {f.code for f in lint_spec(parse_spec(p))}
+    assert ("PLACEHOLDER" in codes) is flagged

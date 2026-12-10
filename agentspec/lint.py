@@ -10,7 +10,15 @@ MIN_DESCRIPTION_WORDS = 8
 MIN_BODY_WORDS = 300
 RULES_HEADING = re.compile(r"rule|must follow|boundar|constraint|never", re.I)
 DELIVERABLE_HEADING = re.compile(r"deliverable|success metric|output|what you (ship|produce)|results", re.I)
-PLACEHOLDER = re.compile(r"\b(TODO|TBD|FIXME|lorem ipsum|placeholder)\b", re.I)
+# Marker-shaped only. Bare words are prose: "no TODO in production code paths",
+# "[PLACEHOLDER] values until playtested" and "placeholder mangling" are all legitimate.
+PLACEHOLDER = re.compile(
+    r"(?im)^\s*(?:[-*+]\s*)?(?:TODO|TBD|FIXME)\b"   # a line that starts with a marker
+    r"|<!--\s*(?:TODO|TBD|FIXME)"                    # an HTML comment marker
+    r"|\b(?:TODO|TBD|FIXME):"                         # an inline marker with a colon
+    r"|\|\s*(?:TODO|TBD|FIXME)\s*\|"                 # a table cell holding only a marker
+    r"|\blorem ipsum\b"                              # filler text
+)
 
 ERROR = "error"
 WARN = "warn"
@@ -41,7 +49,8 @@ def lint_spec(spec: AgentSpec) -> list[Finding]:
     if not DELIVERABLE_HEADING.search(heads):
         f.append(Finding("NO_DELIVERABLES", WARN, "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"))
     if PLACEHOLDER.search(spec.body):
-        f.append(Finding("PLACEHOLDER", ERROR, "placeholder text left in the spec body"))
+        hit = PLACEHOLDER.search(spec.body)
+        f.append(Finding("PLACEHOLDER", ERROR, f"placeholder marker left in the body: {hit.group(0).strip()[:40]}"))
     unknown = set(spec.frontmatter) - KNOWN_KEYS
     if unknown:
         f.append(Finding("FM_UNKNOWN_KEYS", WARN, f"unknown frontmatter keys: {', '.join(sorted(unknown))}"))

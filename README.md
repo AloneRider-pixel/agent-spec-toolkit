@@ -34,7 +34,7 @@ agentspec lint ./agents
 ```
 
 ```
-287 specs: 219 clean, 22 errors, 71 warnings
+287 specs: 231 clean, 10 errors, 71 warnings
 strategy/QUICKSTART.md  error  PARSE           missing frontmatter block
 marketing/x.md          warn   NO_DELIVERABLES no deliverables/success-metrics section; 'production-ready' claims stay uncheckable
 gate: fail-on=error -> FAIL
@@ -44,7 +44,7 @@ gate: fail-on=error -> FAIL
 |---|---|---|
 | `PARSE` | error | No frontmatter block, unterminated frontmatter, or invalid YAML |
 | `NAME_MISSING` / `DESC_MISSING` | error | Frontmatter has no name or description, so routing and UIs have nothing to show |
-| `PLACEHOLDER` | error | TODO / TBD / FIXME / lorem ipsum left in the body |
+| `PLACEHOLDER` | error | A TODO / TBD / FIXME marker or lorem ipsum left in the body. Bare mentions in prose are not flagged |
 | `DESC_SHORT` | warn | Description under 8 words |
 | `BODY_THIN` | warn | Body under 300 words |
 | `NO_RULES` | warn | No rules / boundaries / constraints heading |
@@ -107,16 +107,16 @@ model judges whether the rule held. Generator and judge are different models on 
 Run 2026-12-11 against [agency-agents @ `dca2ec4`](https://github.com/msitarzewski/agency-agents/commit/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1)
 (2026-12-03): 287 spec files. Raw reports are in [`results/`](results).
 
-**Lint:** 219 clean, 22 errors, 71 warnings.
+**Lint:** 231 clean, 10 errors, 71 warnings.
 
 | Finding | Count | Meaning |
 |---|---|---|
 | NO_DELIVERABLES | 37 | no deliverables or success-metrics section, so "production-ready" claims stay uncheckable |
 | NO_RULES | 25 | no rules or boundaries section, so nothing tells the agent what to refuse |
-| PLACEHOLDER | 13 | TODO/TBD text still in the spec |
 | BODY_THIN | 8 | under 300 words of prompt body |
 | PARSE | 3 | three files at `strategy/` root are prose docs with no frontmatter, not specs |
 | NAME_MISSING / DESC_MISSING | 3 / 3 | same three docs |
+| PLACEHOLDER | 1 | `marketing-podcast-strategist.md` still has a `TBD` cell in its episode table |
 | DUP_NAME | 1 | `integrations/mcp-memory/backend-architect-with-memory.md` reuses a division spec's name |
 
 **Routing eval:** 30 labelled tasks over 284 usable specs (`eval/routing_tasks.json`, `results/route_eval.json`).
@@ -159,7 +159,7 @@ the point of having the eval.
 
 ```bash
 pip install -e ".[test]"
-python -m pytest tests/ -q      # 25 tests, no network
+python -m pytest tests/ -q      # 33 tests, no network
 ```
 
 ## Credit and license

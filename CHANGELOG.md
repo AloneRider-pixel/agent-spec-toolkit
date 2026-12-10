@@ -18,9 +18,13 @@ Usable on spec libraries other than the one it was built against, and installabl
 - **`python -m agentspec`** works in addition to the `agentspec` entry point, and `--version` is supported.
 - **Distribution:** composite GitHub Action (`action.yml`), PyPI trusted-publishing workflow on `v*` tags,
   a packaging job in CI that builds, `twine check`s and installs the wheel, and a 3.10/3.12/3.13 test matrix.
-- **Tests:** 6 to 25, covering layout discovery, YAML frontmatter, exit-code gates, report formats and the
-  guarantee that lint imports no retrieval or LLM module.
-- **Re-measured** against agency-agents @ `dca2ec4`: 287 specs, 219 clean, 22 errors, 71 warnings;
+- **`PLACEHOLDER` means a marker, not the word.** The rule now matches a line that starts with TODO/TBD/FIXME, an
+  inline `TODO:`, an HTML comment marker, a table cell holding only a marker, or lorem ipsum. Prose like "no TODO in
+  production code paths" or "[PLACEHOLDER] values until playtested" is no longer an error: on agency-agents that was
+  12 of 13 hits.
+- **Tests:** 6 to 33, covering layout discovery, YAML frontmatter, exit-code gates, report formats, placeholder
+  precision and the guarantee that lint imports no retrieval or LLM module.
+- **Re-measured** against agency-agents @ `dca2ec4`: 287 specs, 231 clean, 10 errors, 71 warnings;
   routing BM25 hit@1 0.633, dense 0.767 over 284 specs.
 
 ## 0.1.0 - 2026-12-06

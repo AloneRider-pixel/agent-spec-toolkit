@@ -2,19 +2,12 @@
  "tool": "agentspec",
  "version": "0.2.0",
  "specs": 287,
- "clean": 219,
- "errors": 22,
+ "clean": 231,
+ "errors": 10,
  "warnings": 71,
  "fail_on": "never",
  "passed": true,
  "findings": {
-  "/tmp/aa/engineering/engineering-cms-developer.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
   "/tmp/aa/engineering/engineering-code-reviewer.md": [
    {
     "code": "NO_DELIVERABLES",
@@ -27,20 +20,6 @@
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/aa/engineering/engineering-drupal-performance.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
-  "/tmp/aa/engineering/engineering-filament-optimization-specialist.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
    }
   ],
   "/tmp/aa/engineering/engineering-gaussdb-expert.md": [
@@ -57,39 +36,11 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/aa/engineering/engineering-i18n-engineer.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
-  "/tmp/aa/engineering/engineering-minimal-change-engineer.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
   "/tmp/aa/engineering/engineering-multi-agent-systems-architect.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/aa/engineering/engineering-rapid-prototyper.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
-  "/tmp/aa/engineering/engineering-section-508-specialist.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
    }
   ],
   "/tmp/aa/engineering/engineering-senior-developer.md": [
@@ -111,20 +62,6 @@
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/aa/game-development/game-designer.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
-  "/tmp/aa/game-development/roblox-studio/roblox-experience-designer.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
    }
   ],
   "/tmp/aa/gis/gis-3d-scene-developer.md": [
@@ -218,13 +155,6 @@
     "message": "name also used by /tmp/aa/engineering/engineering-backend-architect.md"
    }
   ],
-  "/tmp/aa/marketing/marketing-agentic-search-optimizer.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
   "/tmp/aa/marketing/marketing-content-creator.md": [
    {
     "code": "NO_RULES",
@@ -243,7 +173,7 @@
    {
     "code": "PLACEHOLDER",
     "severity": "error",
-    "message": "placeholder text left in the spec body"
+    "message": "placeholder marker left in the body: | TBD |"
    }
   ],
   "/tmp/aa/marketing/marketing-social-media-strategist.md": [
@@ -480,13 +410,6 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/aa/specialized/resume-tailor.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
-   }
-  ],
   "/tmp/aa/specialized/specialized-document-generator.md": [
    {
     "code": "BODY_THIN",
@@ -497,13 +420,6 @@
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/aa/specialized/zk-steward.md": [
-   {
-    "code": "PLACEHOLDER",
-    "severity": "error",
-    "message": "placeholder text left in the spec body"
    }
   ],
   "/tmp/aa/strategy/EXECUTIVE-BRIEF.md": [
