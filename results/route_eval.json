@@ -1,13 +1,17 @@
 {
  "summary": {
   "tasks": 30,
-  "agents": 268,
+  "agents": 284,
+  "modes": [
+   "bm25",
+   "dense"
+  ],
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "bm25": {
    "hit_at_1": 0.6333,
-   "hit_at_3": 0.8667,
+   "hit_at_3": 0.8333,
    "hit_at_5": 0.8667,
-   "mrr": 0.7278
+   "mrr": 0.725
   },
   "dense": {
    "hit_at_1": 0.7667,
@@ -132,7 +136,7 @@
   {
    "task": "Design the interface for our new analytics dashboard",
    "expect": "design/design-ui-designer.md",
-   "bm25_rank": 3,
+   "bm25_rank": 4,
    "bm25_top": "support/support-analytics-reporter.md",
    "dense_rank": 4,
    "dense_top": "support/support-analytics-reporter.md"

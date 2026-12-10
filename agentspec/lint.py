@@ -4,13 +4,16 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from .spec import AgentSpec
+from .spec import KNOWN_KEYS, AgentSpec
 
 MIN_DESCRIPTION_WORDS = 8
 MIN_BODY_WORDS = 300
 RULES_HEADING = re.compile(r"rule|must follow|boundar|constraint|never", re.I)
 DELIVERABLE_HEADING = re.compile(r"deliverable|success metric|output|what you (ship|produce)|results", re.I)
 PLACEHOLDER = re.compile(r"\b(TODO|TBD|FIXME|lorem ipsum|placeholder)\b", re.I)
+
+ERROR = "error"
+WARN = "warn"
 
 
 @dataclass
@@ -23,25 +26,25 @@ class Finding:
 def lint_spec(spec: AgentSpec) -> list[Finding]:
     f: list[Finding] = []
     if spec.parse_error:
-        f.append(Finding("PARSE", "error", spec.parse_error))
+        f.append(Finding("PARSE", ERROR, spec.parse_error))
     if not spec.name:
-        f.append(Finding("NAME_MISSING", "error", "frontmatter has no name"))
+        f.append(Finding("NAME_MISSING", ERROR, "frontmatter has no name"))
     if not spec.description:
-        f.append(Finding("DESC_MISSING", "error", "frontmatter has no description"))
+        f.append(Finding("DESC_MISSING", ERROR, "frontmatter has no description"))
     elif len(spec.description.split()) < MIN_DESCRIPTION_WORDS:
-        f.append(Finding("DESC_SHORT", "warn", f"description has {len(spec.description.split())} words (< {MIN_DESCRIPTION_WORDS}); routing and UIs depend on it"))
+        f.append(Finding("DESC_SHORT", WARN, f"description has {len(spec.description.split())} words (< {MIN_DESCRIPTION_WORDS}); routing and UIs depend on it"))
     if spec.word_count < MIN_BODY_WORDS:
-        f.append(Finding("BODY_THIN", "warn", f"body has {spec.word_count} words (< {MIN_BODY_WORDS}); thin specs give the model little to follow"))
+        f.append(Finding("BODY_THIN", WARN, f"body has {spec.word_count} words (< {MIN_BODY_WORDS}); thin specs give the model little to follow"))
     heads = " | ".join(spec.headings)
     if not RULES_HEADING.search(heads):
-        f.append(Finding("NO_RULES", "warn", "no rules/boundaries section; nothing tells the agent what it must refuse"))
+        f.append(Finding("NO_RULES", WARN, "no rules/boundaries section; nothing tells the agent what it must refuse"))
     if not DELIVERABLE_HEADING.search(heads):
-        f.append(Finding("NO_DELIVERABLES", "warn", "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"))
+        f.append(Finding("NO_DELIVERABLES", WARN, "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"))
     if PLACEHOLDER.search(spec.body):
-        f.append(Finding("PLACEHOLDER", "error", "placeholder text left in the spec body"))
-    unknown = set(spec.frontmatter) - {"name", "description", "tools", "color", "emoji", "vibe", "model", "author"}
+        f.append(Finding("PLACEHOLDER", ERROR, "placeholder text left in the spec body"))
+    unknown = set(spec.frontmatter) - KNOWN_KEYS
     if unknown:
-        f.append(Finding("FM_UNKNOWN_KEYS", "warn", f"unknown frontmatter keys: {', '.join(sorted(unknown))}"))
+        f.append(Finding("FM_UNKNOWN_KEYS", WARN, f"unknown frontmatter keys: {', '.join(sorted(unknown))}"))
     return f
 
 
@@ -52,7 +55,14 @@ def lint_all(specs: list[AgentSpec]) -> dict:
     for s in specs:
         key = s.name.strip().lower()
         if key and key in seen and seen[key] != str(s.path):
-            per_spec[str(s.path)].append(Finding("DUP_NAME", "warn", f"name also used by {seen[key]}"))
+            per_spec[str(s.path)].append(Finding("DUP_NAME", WARN, f"name also used by {seen[key]}"))
         elif key:
             seen[key] = str(s.path)
     return per_spec
+
+
+def counts(findings: dict) -> tuple[int, int]:
+    """(errors, warnings) across every file."""
+    errors = sum(1 for fs in findings.values() for f in fs if f.severity == ERROR)
+    warns = sum(1 for fs in findings.values() for f in fs if f.severity == WARN)
+    return errors, warns

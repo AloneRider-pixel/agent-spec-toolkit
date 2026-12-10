@@ -1,0 +1,46 @@
+name: "Agent Spec Lint"
+description: "Lint Markdown agent specs: frontmatter, rules and deliverables sections, placeholders, duplicate names. Fails the job on real defects."
+author: "Himanshu Bisht"
+branding:
+  icon: "check-circle"
+  color: "purple"
+
+inputs:
+  specs-dir:
+    description: "Directory holding your agent specs (searched recursively)."
+    required: false
+    default: "."
+  fail-on:
+    description: "Severity that fails the job: error (default), warn, or never."
+    required: false
+    default: "error"
+  exclude:
+    description: "Comma-separated globs to skip, relative to the repo root (e.g. docs/*.md,AGENTS.md)."
+    required: false
+    default: ""
+  python-version:
+    description: "Python version for the lint run."
+    required: false
+    default: "3.12"
+
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+    - shell: bash
+      run: pip install --quiet "${{ github.action_path }}"
+    - shell: bash
+      env:
+        SPECS_DIR: ${{ inputs.specs-dir }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        EXCLUDE: ${{ inputs.exclude }}
+      run: |
+        args=(lint "$SPECS_DIR" --format github --fail-on "$FAIL_ON")
+        IFS=',' read -ra patterns <<< "$EXCLUDE"
+        for p in "${patterns[@]}"; do
+          p="${p// /}"
+          if [ -n "$p" ]; then args+=(--exclude "$p"); fi
+        done
+        agentspec "${args[@]}"

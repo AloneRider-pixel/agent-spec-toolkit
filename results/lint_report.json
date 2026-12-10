@@ -1,648 +1,336 @@
 {
- "specs": 279,
- "clean": 198,
- "errors": 53,
- "warnings": 98,
+ "tool": "agentspec",
+ "version": "0.2.0",
+ "specs": 287,
+ "clean": 219,
+ "errors": 22,
+ "warnings": 71,
+ "fail_on": "never",
+ "passed": true,
  "findings": {
-  "/tmp/agency-agents/.github/PULL_REQUEST_TEMPLATE.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
-    "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/agency-agents/design/design-ui-finish-gate-reviewer.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "unparseable frontmatter line: tier: free"
-   },
-   {
-    "code": "FM_UNKNOWN_KEYS",
-    "severity": "warn",
-    "message": "unknown frontmatter keys: services"
-   }
-  ],
-  "/tmp/agency-agents/engineering/engineering-cms-developer.md": [
+  "/tmp/aa/engineering/engineering-cms-developer.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-code-reviewer.md": [
+  "/tmp/aa/engineering/engineering-code-reviewer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-database-optimizer.md": [
+  "/tmp/aa/engineering/engineering-database-optimizer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-drupal-performance.md": [
+  "/tmp/aa/engineering/engineering-drupal-performance.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-filament-optimization-specialist.md": [
+  "/tmp/aa/engineering/engineering-filament-optimization-specialist.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-gaussdb-expert.md": [
+  "/tmp/aa/engineering/engineering-gaussdb-expert.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-git-workflow-master.md": [
+  "/tmp/aa/engineering/engineering-git-workflow-master.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-i18n-engineer.md": [
+  "/tmp/aa/engineering/engineering-i18n-engineer.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-minimal-change-engineer.md": [
+  "/tmp/aa/engineering/engineering-minimal-change-engineer.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-multi-agent-systems-architect.md": [
+  "/tmp/aa/engineering/engineering-multi-agent-systems-architect.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-rapid-prototyper.md": [
+  "/tmp/aa/engineering/engineering-rapid-prototyper.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-section-508-specialist.md": [
+  "/tmp/aa/engineering/engineering-section-508-specialist.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-senior-developer.md": [
+  "/tmp/aa/engineering/engineering-senior-developer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-software-architect.md": [
+  "/tmp/aa/engineering/engineering-software-architect.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/engineering/engineering-sre.md": [
+  "/tmp/aa/engineering/engineering-sre.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/examples/README.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
-    "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/agency-agents/examples/nexus-spatial-discovery.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
-    "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/agency-agents/examples/workflow-book-chapter.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
-    "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/agency-agents/examples/workflow-landing-page.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
-    "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   },
+  "/tmp/aa/game-development/game-designer.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/examples/workflow-startup-mvp.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
-    "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/agency-agents/examples/workflow-with-memory.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
-    "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/agency-agents/game-development/game-designer.md": [
+  "/tmp/aa/game-development/roblox-studio/roblox-experience-designer.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/gis/gis-3d-scene-developer.md": [
+  "/tmp/aa/gis/gis-3d-scene-developer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-analyst.md": [
+  "/tmp/aa/gis/gis-analyst.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-bim-specialist.md": [
+  "/tmp/aa/gis/gis-bim-specialist.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-cartography-designer.md": [
+  "/tmp/aa/gis/gis-cartography-designer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-drone-reality-mapping.md": [
+  "/tmp/aa/gis/gis-drone-reality-mapping.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-geoai-ml-engineer.md": [
+  "/tmp/aa/gis/gis-geoai-ml-engineer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-geoprocessing-specialist.md": [
+  "/tmp/aa/gis/gis-geoprocessing-specialist.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-qa-engineer.md": [
+  "/tmp/aa/gis/gis-qa-engineer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-solution-engineer.md": [
+  "/tmp/aa/gis/gis-solution-engineer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-spatial-data-engineer.md": [
+  "/tmp/aa/gis/gis-spatial-data-engineer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-spatial-data-scientist.md": [
+  "/tmp/aa/gis/gis-spatial-data-scientist.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/gis/gis-web-gis-developer.md": [
+  "/tmp/aa/gis/gis-web-gis-developer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/healthcare/healthcare-clinical-evidence-agent.md": [
+  "/tmp/aa/integrations/mcp-memory/backend-architect-with-memory.md": [
    {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "unparseable frontmatter line: clinical decision support without claimi"
-   }
-  ],
-  "/tmp/agency-agents/healthcare/healthcare-innovation-strategist.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "unparseable frontmatter line: builds trust with doctors and patients s"
-   }
-  ],
-  "/tmp/agency-agents/healthcare/healthcare-sovereign-health-systems-agent.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "unparseable frontmatter line: Someone has to build it first."
-   }
-  ],
-  "/tmp/agency-agents/integrations/README.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "missing frontmatter block"
-   },
-   {
-    "code": "NAME_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no name"
-   },
-   {
-    "code": "DESC_MISSING",
-    "severity": "error",
-    "message": "frontmatter has no description"
-   },
-   {
-    "code": "BODY_THIN",
+    "code": "DUP_NAME",
     "severity": "warn",
-    "message": "body has 0 words (< 300); thin specs give the model little to follow"
-   },
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
+    "message": "name also used by /tmp/aa/engineering/engineering-backend-architect.md"
    }
   ],
-  "/tmp/agency-agents/marketing/marketing-agentic-search-optimizer.md": [
+  "/tmp/aa/marketing/marketing-agentic-search-optimizer.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/marketing/marketing-carousel-growth-engine.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "unparseable frontmatter line: tier: free"
-   },
-   {
-    "code": "FM_UNKNOWN_KEYS",
-    "severity": "warn",
-    "message": "unknown frontmatter keys: services"
-   }
-  ],
-  "/tmp/agency-agents/marketing/marketing-content-creator.md": [
+  "/tmp/aa/marketing/marketing-content-creator.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/marketing/marketing-growth-hacker.md": [
+  "/tmp/aa/marketing/marketing-growth-hacker.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/marketing/marketing-multi-platform-publisher.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "unparseable frontmatter line: tier: free"
-   },
-   {
-    "code": "FM_UNKNOWN_KEYS",
-    "severity": "warn",
-    "message": "unknown frontmatter keys: services"
-   }
-  ],
-  "/tmp/agency-agents/marketing/marketing-podcast-strategist.md": [
+  "/tmp/aa/marketing/marketing-podcast-strategist.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/marketing/marketing-social-media-strategist.md": [
+  "/tmp/aa/marketing/marketing-social-media-strategist.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/marketing/marketing-x-twitter-intelligence-analyst.md": [
-   {
-    "code": "PARSE",
-    "severity": "error",
-    "message": "unparseable frontmatter line: tier: paid"
-   },
-   {
-    "code": "FM_UNKNOWN_KEYS",
-    "severity": "warn",
-    "message": "unknown frontmatter keys: services"
-   }
-  ],
-  "/tmp/agency-agents/paid-media/paid-media-auditor.md": [
+  "/tmp/aa/paid-media/paid-media-auditor.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/paid-media/paid-media-creative-strategist.md": [
+  "/tmp/aa/paid-media/paid-media-creative-strategist.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/paid-media/paid-media-paid-social-strategist.md": [
+  "/tmp/aa/paid-media/paid-media-paid-social-strategist.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/paid-media/paid-media-ppc-strategist.md": [
+  "/tmp/aa/paid-media/paid-media-ppc-strategist.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/paid-media/paid-media-programmatic-buyer.md": [
+  "/tmp/aa/paid-media/paid-media-programmatic-buyer.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/paid-media/paid-media-search-query-analyst.md": [
+  "/tmp/aa/paid-media/paid-media-search-query-analyst.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/paid-media/paid-media-tracking-specialist.md": [
+  "/tmp/aa/paid-media/paid-media-tracking-specialist.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/product/product-feedback-synthesizer.md": [
+  "/tmp/aa/product/product-feedback-synthesizer.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/product/product-sprint-prioritizer.md": [
+  "/tmp/aa/product/product-sprint-prioritizer.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/product/product-trend-researcher.md": [
+  "/tmp/aa/product/product-trend-researcher.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/sales/sales-deal-strategist.md": [
+  "/tmp/aa/sales/sales-deal-strategist.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/sales/sales-discovery-coach.md": [
+  "/tmp/aa/sales/sales-discovery-coach.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
@@ -654,33 +342,21 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/sales/sales-engineer.md": [
+  "/tmp/aa/sales/sales-engineer.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
     "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
    }
   ],
-  "/tmp/agency-agents/sales/sales-outbound-strategist.md": [
+  "/tmp/aa/sales/sales-outbound-strategist.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/spatial-computing/terminal-integration-specialist.md": [
-   {
-    "code": "NO_RULES",
-    "severity": "warn",
-    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
-   },
-   {
-    "code": "NO_DELIVERABLES",
-    "severity": "warn",
-    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
-   }
-  ],
-  "/tmp/agency-agents/spatial-computing/visionos-spatial-engineer.md": [
+  "/tmp/aa/spatial-computing/terminal-integration-specialist.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
@@ -692,7 +368,19 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/spatial-computing/xr-cockpit-interaction-specialist.md": [
+  "/tmp/aa/spatial-computing/visionos-spatial-engineer.md": [
+   {
+    "code": "NO_RULES",
+    "severity": "warn",
+    "message": "no rules/boundaries section; nothing tells the agent what it must refuse"
+   },
+   {
+    "code": "NO_DELIVERABLES",
+    "severity": "warn",
+    "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
+   }
+  ],
+  "/tmp/aa/spatial-computing/xr-cockpit-interaction-specialist.md": [
    {
     "code": "BODY_THIN",
     "severity": "warn",
@@ -709,7 +397,7 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/spatial-computing/xr-immersive-developer.md": [
+  "/tmp/aa/spatial-computing/xr-immersive-developer.md": [
    {
     "code": "BODY_THIN",
     "severity": "warn",
@@ -726,7 +414,7 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/spatial-computing/xr-interface-architect.md": [
+  "/tmp/aa/spatial-computing/xr-interface-architect.md": [
    {
     "code": "BODY_THIN",
     "severity": "warn",
@@ -743,63 +431,63 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/chief-financial-officer.md": [
+  "/tmp/aa/specialized/chief-financial-officer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/data-consolidation-agent.md": [
+  "/tmp/aa/specialized/data-consolidation-agent.md": [
    {
     "code": "BODY_THIN",
     "severity": "warn",
     "message": "body has 281 words (< 300); thin specs give the model little to follow"
    }
   ],
-  "/tmp/agency-agents/specialized/data-privacy-officer.md": [
+  "/tmp/aa/specialized/data-privacy-officer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/esg-sustainability-officer.md": [
+  "/tmp/aa/specialized/esg-sustainability-officer.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/ma-integration-manager.md": [
+  "/tmp/aa/specialized/ma-integration-manager.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/operations-manager.md": [
+  "/tmp/aa/specialized/operations-manager.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/organizational-psychologist.md": [
+  "/tmp/aa/specialized/organizational-psychologist.md": [
    {
     "code": "NO_DELIVERABLES",
     "severity": "warn",
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/resume-tailor.md": [
+  "/tmp/aa/specialized/resume-tailor.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/specialized/specialized-document-generator.md": [
+  "/tmp/aa/specialized/specialized-document-generator.md": [
    {
     "code": "BODY_THIN",
     "severity": "warn",
@@ -811,14 +499,14 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/specialized/zk-steward.md": [
+  "/tmp/aa/specialized/zk-steward.md": [
    {
     "code": "PLACEHOLDER",
     "severity": "error",
     "message": "placeholder text left in the spec body"
    }
   ],
-  "/tmp/agency-agents/strategy/EXECUTIVE-BRIEF.md": [
+  "/tmp/aa/strategy/EXECUTIVE-BRIEF.md": [
    {
     "code": "PARSE",
     "severity": "error",
@@ -850,7 +538,7 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/strategy/QUICKSTART.md": [
+  "/tmp/aa/strategy/QUICKSTART.md": [
    {
     "code": "PARSE",
     "severity": "error",
@@ -882,7 +570,7 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/strategy/nexus-strategy.md": [
+  "/tmp/aa/strategy/nexus-strategy.md": [
    {
     "code": "PARSE",
     "severity": "error",
@@ -914,7 +602,7 @@
     "message": "no deliverables/success-metrics section; 'production-ready' claims stay uncheckable"
    }
   ],
-  "/tmp/agency-agents/testing/testing-evidence-collector.md": [
+  "/tmp/aa/testing/testing-evidence-collector.md": [
    {
     "code": "NO_RULES",
     "severity": "warn",
