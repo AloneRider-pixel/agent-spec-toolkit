@@ -1,0 +1,14 @@
+# Use in any repo: add this to .pre-commit-config.yaml
+#   - repo: https://github.com/AloneRider-pixel/agent-spec-toolkit
+#     rev: v0.2.0
+#     hooks:
+#       - id: agentspec-lint
+- id: agentspec-lint
+  name: agentspec lint
+  description: Lint Markdown agent specs (frontmatter, rules and deliverables sections, placeholders, duplicate names)
+  entry: agentspec lint
+  language: python
+  additional_dependencies: ["pyyaml>=6"]
+  files: \.md$
+  pass_filenames: false
+  args: ["."]

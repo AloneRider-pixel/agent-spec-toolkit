@@ -82,6 +82,19 @@ or without the action:
 - run: pipx run agent-spec-toolkit lint agents --format github --fail-on error
 ```
 
+### As a pre-commit hook
+
+```yaml
+# .pre-commit-config.yaml
+repos:
+  - repo: https://github.com/AloneRider-pixel/agent-spec-toolkit
+    rev: v0.2.0
+    hooks:
+      - id: agentspec-lint
+```
+
+Pass your specs directory through `args`, e.g. `args: ["agents", "--fail-on", "warn"]`.
+
 ## Routing eval
 
 ```bash
@@ -107,7 +120,9 @@ model judges whether the rule held. Generator and judge are different models on 
 Run 2026-12-11 against [agency-agents @ `dca2ec4`](https://github.com/msitarzewski/agency-agents/commit/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1)
 (2026-12-03): 287 spec files. Raw reports are in [`results/`](results).
 
-**Lint:** 231 clean, 10 errors, 71 warnings.
+**Lint:** 231 clean, 10 errors, 71 warnings. All ten errors are docs or template cells, not broken specs:
+three prose files at `strategy/` root have no frontmatter (nine findings) and one template table holds a `TBD`.
+The 287 specs themselves have no structural errors.
 
 | Finding | Count | Meaning |
 |---|---|---|
@@ -116,7 +131,7 @@ Run 2026-12-11 against [agency-agents @ `dca2ec4`](https://github.com/msitarzews
 | BODY_THIN | 8 | under 300 words of prompt body |
 | PARSE | 3 | three files at `strategy/` root are prose docs with no frontmatter, not specs |
 | NAME_MISSING / DESC_MISSING | 3 / 3 | same three docs |
-| PLACEHOLDER | 1 | `marketing-podcast-strategist.md` still has a `TBD` cell in its episode table |
+| PLACEHOLDER | 1 | `marketing-podcast-strategist.md` has a `TBD` in a template episode table |
 | DUP_NAME | 1 | `integrations/mcp-memory/backend-architect-with-memory.md` reuses a division spec's name |
 
 **Routing eval:** 30 labelled tasks over 284 usable specs (`eval/routing_tasks.json`, `results/route_eval.json`).
