@@ -16,13 +16,15 @@ It was built against [msitarzewski/agency-agents](https://github.com/msitarzewsk
 
 ## Install
 
+Not on PyPI yet, so install from the repository:
+
 ```bash
-pipx install agent-spec-toolkit          # or: uv tool install agent-spec-toolkit
+pipx install git+https://github.com/AloneRider-pixel/agent-spec-toolkit.git
 agentspec --version
 
-pip install "agent-spec-toolkit[route]"  # + BM25 routing eval
-pip install "agent-spec-toolkit[dense]"  # + local embeddings (downloads BGE-small, CPU only)
-pip install "agent-spec-toolkit[llm]"    # + behaviour check (Groq free tier)
+pip install "agent-spec-toolkit[route] @ git+https://github.com/AloneRider-pixel/agent-spec-toolkit.git"  # + BM25 routing eval
+pip install "agent-spec-toolkit[dense] @ git+https://github.com/AloneRider-pixel/agent-spec-toolkit.git"  # + local embeddings (BGE-small, CPU only)
+pip install "agent-spec-toolkit[llm] @ git+https://github.com/AloneRider-pixel/agent-spec-toolkit.git"    # + behaviour check (Groq free tier)
 ```
 
 `lint` needs only PyYAML. The retrieval and LLM extras are opt-in, so the common case stays a small install.
@@ -79,7 +81,7 @@ directly or use `--exclude`.
 or without the action:
 
 ```yaml
-- run: pipx run agent-spec-toolkit lint agents --format github --fail-on error
+- run: pipx run --spec git+https://github.com/AloneRider-pixel/agent-spec-toolkit.git agent-spec-toolkit lint agents --format github --fail-on error
 ```
 
 ### As a pre-commit hook
