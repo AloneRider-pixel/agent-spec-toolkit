@@ -4,19 +4,48 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-spec-toolkit"
-version = "0.1.0"
-description = "Lint, route-evaluate and behavior-check Markdown agent specs (built against msitarzewski/agency-agents)"
+dynamic = ["version"]
+description = "Lint, route-evaluate and behaviour-check Markdown agent specs"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-dependencies = ["rank-bm25>=0.2.2", "numpy>=1.26", "fastembed>=0.7"]
+authors = [{ name = "Himanshu Bisht" }]
+keywords = ["agents", "llm", "agent-specs", "prompt-engineering", "lint", "evaluation", "routing", "bm25"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+]
+# Lint needs only PyYAML; the retrieval and LLM commands are extras.
+dependencies = ["pyyaml>=6"]
 
 [project.optional-dependencies]
+route = ["rank-bm25>=0.2.2", "numpy>=1.26"]
+dense = ["fastembed>=0.7"]
 llm = ["openai>=1.0", "langchain-openai>=0.3"]
-test = ["pytest>=8"]
+test = ["pytest>=8", "rank-bm25>=0.2.2", "numpy>=1.26"]
+all = ["agent-spec-toolkit[route,dense,llm]"]
+
+[project.urls]
+Homepage = "https://github.com/AloneRider-pixel/agent-spec-toolkit"
+Source = "https://github.com/AloneRider-pixel/agent-spec-toolkit"
+Issues = "https://github.com/AloneRider-pixel/agent-spec-toolkit/issues"
+Changelog = "https://github.com/AloneRider-pixel/agent-spec-toolkit/blob/main/CHANGELOG.md"
 
 [project.scripts]
 agentspec = "agentspec.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "agentspec.__version__" }
 
 [tool.setuptools.packages.find]
 include = ["agentspec*"]
