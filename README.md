@@ -14,6 +14,8 @@ This toolkit gives you three checks you can run in CI:
 It was built against [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (MIT),
 287 specs across 22 divisions, but nothing is specific to that library: point it at any directory.
 
+![agentspec lint catching a missing frontmatter block and a placeholder marker across 287 specs](docs/lint-demo.svg)
+
 ## Install
 
 Not on PyPI yet, so install from the repository:
